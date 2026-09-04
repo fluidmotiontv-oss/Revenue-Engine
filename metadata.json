@@ -1,0 +1,8 @@
+{
+  "name": "RevenueEngine-AI",
+  "description": "An elite AI monetization strategist that turns your skills and assets into actionable revenue plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
